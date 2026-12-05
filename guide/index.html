@@ -823,6 +823,26 @@
       gap: var(--space-xs);
     }
 
+    /* Video embed */
+    .video-embed {
+      position: relative;
+      width: 100%;
+      max-width: 880px;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--rounded-lg);
+      overflow: hidden;
+      background-color: #000;
+      box-shadow: var(--shadow-soft);
+    }
+    .video-embed iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
     /* Scroll reveal */
     .reveal {
       opacity: 0;
@@ -944,6 +964,23 @@
           お使いのブラウザでは動画を再生できません。
         </video>
         <p style="font-size:0.8rem;opacity:0.75;margin-top:0.5rem;">動画生成： NoLang (no-lang.com)／音声： Otologic (https://otologic.jp) [Source] CC BY 4.0</p>
+      </div>
+    </section>
+
+    <!-- CM v8 embed -->
+    <section id="sec-cm" class="guide-section reveal" aria-label="Studio Miraie 紹介CM">
+      <div>
+        <span class="kicker">CM｜紹介動画</span>
+        <h2>Studio Miraie 紹介CM</h2>
+        <div class="video-embed">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/2xzrybVkvMc?rel=0"
+            title="Studio Miraie 紹介CM"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
       </div>
     </section>
 
